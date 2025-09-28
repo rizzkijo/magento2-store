@@ -1,0 +1,24 @@
+# Build/runtime
+/pub/static/
+/pub/media/
+/var/
+/generated/
+/vendor/
+
+# Magento config
+app/etc/env.php
+auth.json
+
+# Optional (hapus kalau kamu butuh)
+dev/
+phpserver/
+nginx.conf.sample
+Gruntfile.js
+Gruntfile.js.sample
+grunt-config.json
+grunt-config.json.sample
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
